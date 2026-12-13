@@ -6,7 +6,7 @@ $$
 z=p_1^2+p_2^2+p_3^2+p_4^2+p_5^2.
 $$
 
-这里“奇”指素元的实部与虚部之和为奇数。允许重复，允许所有相伴元，目标没有范数下界或象限限制。[@nnzphy 的 Lean 证明](Conjectures/Goldbach/AlgfWaringGaussianFiveOddPrimeSquaresConjecture.lean#L88) 已通过[上游核验](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/4396b01ae9b3d8fae5f8d92dad2c4c646c976b84)。[独立构建与公理检查](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49109817105)涵盖本仓库的完整证明依赖。
+这里“奇”指素元的实部与虚部之和为奇数。允许重复，允许所有相伴元，目标没有范数下界或象限限制。[@nnzphy 的 Lean 证明](Conjectures/Goldbach/AlgfWaringGaussianFiveOddPrimeSquaresConjecture.lean#L88) 已通过[上游核验](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/4396b01ae9b3d8fae5f8d92dad2c4c646c976b84)。[独立构建与公理检查](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340)涵盖本仓库的完整证明依赖。
 
 **Theorem.** For every Gaussian integer $a+bi$, a representation as a sum of five squares of odd Gaussian primes exists exactly when $a$ is odd and $4\mid b$. Odd means that the two coordinates sum to an odd integer. Repetitions and all associates are allowed. There is no norm threshold, sector restriction or conjectural hypothesis. The upstream Lean verifier accepted the proof. This standalone distribution includes its project dependencies and an [axiom audit](Audit.lean).
 
@@ -54,7 +54,11 @@ lake build
 lake env lean Audit.lean
 ```
 
-[Lean 4.36.0](lean-toolchain) · [Mathlib fc4f59e5](https://github.com/leanprover-community/mathlib4/commit/fc4f59e577feb1a4956671bc04ac18aaaf8cd842) · [依赖锁定](lake-manifest.json)。默认构建包含全部 89 个项目模块。[Linux 工作流](.github/workflows/lean.yml)从独立检出编译项目源码，复用 Mathlib 缓存，再对必要性、充分性及完整等价定理运行 `#check` 和 `#print axioms`。运行记录见 [Actions](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49109817105)。
+[Lean 4.36.0](lean-toolchain) · [Mathlib fc4f59e5](https://github.com/leanprover-community/mathlib4/commit/fc4f59e577feb1a4956671bc04ac18aaaf8cd842) · [依赖锁定](lake-manifest.json)。默认构建包含全部 89 个项目模块。[Linux 工作流](.github/workflows/lean.yml)从独立检出编译项目源码，复用 Mathlib 缓存，再对必要性、充分性及完整等价定理运行 `#check` 和 `#print axioms`。运行记录见 [Actions](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340)。
+
+**公理审计结果。** 三个声明均只依赖 `propext`、`Classical.choice`、`Quot.sound`，未出现 `sorryAx` 或其他公理。查看 [Lean 原始输出](audit.txt) 和 [独立复现记录](VERIFICATION.md)。
+
+All three declarations use only propositional extensionality, classical choice and quotient soundness. The [audit transcript](audit.txt) includes the elaborated statement so that the quantifiers and parity conditions can be compared directly.
 
 ## 贡献与时间 / Provenance
 

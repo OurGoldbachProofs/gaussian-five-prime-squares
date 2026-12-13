@@ -1,0 +1,21 @@
+GaussianFive.necessary {z p₁ p₂ p₃ p₄ p₅ : GaussianInt} (h₁ : Odd (p₁.re + p₁.im)) (h₂ : Odd (p₂.re + p₂.im))
+  (h₃ : Odd (p₃.re + p₃.im)) (h₄ : Odd (p₄.re + p₄.im)) (h₅ : Odd (p₅.re + p₅.im))
+  (hz : p₁ ^ 2 + p₂ ^ 2 + p₃ ^ 2 + p₄ ^ 2 + p₅ ^ 2 = z) : Odd z.re ∧ 4 ∣ z.im
+'GaussianFive.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+GaussianFive.suffices_admissible {z : GaussianInt} (hz : GaussianFive.Admissible z) : GaussianFive.Represents z
+'GaussianFive.suffices_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conjectures.Goldbach.AlgfWaringGaussianFiveOddPrimeSquaresConjecture (z : GaussianInt) :
+  (∃ p₁ p₂ p₃ p₄ p₅,
+      Prime p₁ ∧
+        Prime p₂ ∧
+          Prime p₃ ∧
+            Prime p₄ ∧
+              Prime p₅ ∧
+                Odd (p₁.re + p₁.im) ∧
+                  Odd (p₂.re + p₂.im) ∧
+                    Odd (p₃.re + p₃.im) ∧
+                      Odd (p₄.re + p₄.im) ∧ Odd (p₅.re + p₅.im) ∧ p₁ ^ 2 + p₂ ^ 2 + p₃ ^ 2 + p₄ ^ 2 + p₅ ^ 2 = z) ↔
+    Odd z.re ∧ 4 ∣ z.im
+'Conjectures.Goldbach.AlgfWaringGaussianFiveOddPrimeSquaresConjecture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
