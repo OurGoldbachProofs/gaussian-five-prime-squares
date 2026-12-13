@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software release and credit the upstream proof contributors listed in README.md."
+title: "Five squares of odd Gaussian primes: a Lean 4 formalization"
+type: software
+authors:
+  - name: "OurGoldbachProofs"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/OurGoldbachProofs/gaussian-five-prime-squares"

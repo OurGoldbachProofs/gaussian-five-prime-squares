@@ -1,0 +1,9 @@
+Five squares of odd Gaussian primes
+Standalone distribution by OurGoldbachProofs, 2026. Apache License 2.0.
+
+Conjectures/ is extracted unchanged from CGandGameEngineLearner/goldbach-proofs
+at 40fa23ec19536f2f48969b86a77204d67122c741. See SOURCES.md and README.md.
+The standalone Lake configuration, audit entry point and documentation are new.
+Upstream contributions include nnzphy, gfhdhytghd, bfvx, muxkin and subfish-zhou.
+Keep the inline credits to zc635 (QGold5), DFQDZZ (PR 316) and OpenAI
+(openai/math, f5702854040e97fa7675c21ba37a9608f5f92dd3, Apache 2.0).

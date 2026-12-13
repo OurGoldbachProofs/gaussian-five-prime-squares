@@ -1,0 +1,24 @@
+{
+  "title": "Five squares of odd Gaussian primes: a Lean 4 formalization",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "OurGoldbachProofs"
+    }
+  ],
+  "description": "Lean 4 formalization of the exact criterion for a Gaussian integer to be a sum of five odd Gaussian prime squares. The real part must be odd and the imaginary part divisible by four. No norm threshold applies. Includes nnzphy’s proof, its project dependencies, attribution and axiom checks.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Gaussian primes",
+    "Waring-Goldbach problem",
+    "Lean 4",
+    "analytic number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
