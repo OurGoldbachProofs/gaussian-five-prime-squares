@@ -17,7 +17,7 @@ The first workflow therefore has a failed status. The replacement check extracts
 
 ## Repeat build
 
-[Run 49110988340](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340) at [8345b8c](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/commit/8345b8ce6b94b0ce211436d2855f3bb0d9d8b605) uses the [multiline check](.github/workflows/lean.yml).
+[Run 49110988340](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340) at [8345b8c](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/commit/8345b8ce6b94b0ce211436d2855f3bb0d9d8b605) passed on 2026-12-13 at 12:52:17 UTC. Lean 4.36.0 (611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, x86_64-unknown-linux-gnu) compiled all project modules. The Mathlib cache command, lake build, lake env lean Audit.lean and the [multiline check](.github/workflows/lean.yml) all exited 0. The three reports agree with the saved transcript.
 
 ## Reproducing the audit
 

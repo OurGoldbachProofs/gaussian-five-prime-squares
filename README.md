@@ -6,9 +6,9 @@ $$
 z=p_1^2+p_2^2+p_3^2+p_4^2+p_5^2.
 $$
 
-这里“奇”指素元的实部与虚部之和为奇数。允许重复，允许所有相伴元，目标没有范数下界或象限限制。[@nnzphy 的 Lean 证明](Conjectures/Goldbach/AlgfWaringGaussianFiveOddPrimeSquaresConjecture.lean#L88) 已通过[上游核验](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/4396b01ae9b3d8fae5f8d92dad2c4c646c976b84)。[独立构建与公理检查](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340)涵盖本仓库的完整证明依赖。
+这里“奇”指素元的实部与虚部之和为奇数。允许重复，允许所有相伴元，目标没有范数下界或象限限制。[@nnzphy 的 Lean 证明](Conjectures/Goldbach/AlgfWaringGaussianFiveOddPrimeSquaresConjecture.lean#L88) 已通过[上游核验](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/4396b01ae9b3d8fae5f8d92dad2c4c646c976b84)。[独立构建与公理检查](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/actions/runs/49110988340)已于 2026 年 12 月 13 日通过，覆盖全部 89 个项目模块。
 
-**Theorem.** For every Gaussian integer $a+bi$, a representation as a sum of five squares of odd Gaussian primes exists exactly when $a$ is odd and $4\mid b$. Odd means that the two coordinates sum to an odd integer. Repetitions and all associates are allowed. There is no norm threshold, sector restriction or conjectural hypothesis. The upstream Lean verifier accepted the proof. This standalone distribution includes its project dependencies and an [axiom audit](Audit.lean).
+**Theorem.** For every Gaussian integer $a+bi$, a representation as a sum of five squares of odd Gaussian primes exists exactly when $a$ is odd and $4\mid b$. Odd means that the two coordinates sum to an odd integer. Repetitions and all associates are allowed. There is no norm threshold, sector restriction or conjectural hypothesis. Both the upstream verifier and an independent Linux rebuild passed. This standalone distribution includes its project dependencies and an [axiom audit](Audit.lean).
 
 [原始任务](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-algf-waring-gaussian-five-odd-prime-squares-conjecture) · [定理入口](Conjectures/Goldbach/AlgfWaringGaussianFiveOddPrimeSquaresConjecture.lean#L88) · [源码与贡献清单](SOURCES.md) · [版本记录](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/releases)
 
