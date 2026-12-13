@@ -11,7 +11,7 @@ jobs:
     env:
       LEAN_NUM_THREADS: 2
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Install pinned Lean and fetch Mathlib cache
         run: |
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
@@ -24,4 +24,13 @@ jobs:
         run: |
           set -eo pipefail
           lake env lean Audit.lean | tee audit.txt
-          test "$(grep -Fc '[propext, Classical.choice, Quot.sound]' audit.txt)" = 3
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          log = Path("audit.txt").read_text()
+          reports = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]+)\]", log)
+          expected = {line.split()[1] for line in Path("Audit.lean").read_text().splitlines() if line.startswith("#check ")}
+          assert len(reports) == len(expected) == 3 and {k for k, _ in reports} == expected, reports
+          for name, axioms in reports:
+              assert {a.strip() for a in axioms.split(",")} == {"propext", "Classical.choice", "Quot.sound"}, (name, axioms)
+          PY
