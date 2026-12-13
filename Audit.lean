@@ -1,0 +1,8 @@
+import Conjectures.Goldbach.AlgfWaringGaussianFiveOddPrimeSquaresConjecture
+
+#check GaussianFive.necessary
+#print axioms GaussianFive.necessary
+#check GaussianFive.suffices_admissible
+#print axioms GaussianFive.suffices_admissible
+#check Conjectures.Goldbach.AlgfWaringGaussianFiveOddPrimeSquaresConjecture
+#print axioms Conjectures.Goldbach.AlgfWaringGaussianFiveOddPrimeSquaresConjecture
