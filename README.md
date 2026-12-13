@@ -1,5 +1,7 @@
 # 五个奇高斯素数的平方和 · Five squares of odd Gaussian primes
 
+[![Zenodo DOI 10.5281/zenodo.25156355](https://zenodo.org/badge/DOI/10.5281/zenodo.25156355.svg)](https://zenodo.org/records/25156355) · [Zenodo 软件归档 v1.0.0](https://zenodo.org/records/25156355) · [GitHub Release](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/releases/tag/v1.0.0)
+
 **定理**　任取 $z=a+bi\in\mathbb Z[i]$。存在五个奇高斯素数 $p_1,\ldots,p_5$ 满足下式，当且仅当 $a$ 为奇数且 $4\mid b$。
 
 $$
@@ -74,4 +76,9 @@ All three declarations use only propositional extensionality, classical choice a
 
 ## 引用 / Citation
 
-OurGoldbachProofs. *Five squares of odd Gaussian primes: a Lean 4 formalization*. Software. [Citation metadata](CITATION.cff) · [Apache-2.0](LICENSE) · [Attribution](NOTICE). Please credit the proof contributors above when reusing the formalization.
+OurGoldbachProofs. *Five squares of odd Gaussian primes: a Lean 4 formalization* (v1.0.0). Zenodo, 2026-12-13. [https://doi.org/10.5281/zenodo.25156355](https://doi.org/10.5281/zenodo.25156355).
+
+- 引用本次核验的源码 / **Version DOI**　[10.5281/zenodo.25156355](https://doi.org/10.5281/zenodo.25156355) · [v1.0.0 源码快照](https://github.com/OurGoldbachProofs/gaussian-five-prime-squares/tree/cf47cad5fa51a046c84d883e28696fd6eafe9271)
+- 引用所有版本 / **Concept DOI**　[10.5281/zenodo.25156354](https://doi.org/10.5281/zenodo.25156354)
+
+[Citation metadata](CITATION.cff) · [Apache-2.0](LICENSE) · [Attribution](NOTICE). Please credit the proof contributors above when reusing the formalization.
